@@ -1,10 +1,10 @@
 <aside class="featured-posts">
   <h3>Unrelated</h3>
   <ul>
-    <li><a href="/2017/02/trip-to-brahmatal-uttarakhand.html">Trek To Bramhatal (Uttarakhand)</a></li>
-    <li><a href="/2017/08/privacy.html">Privacy - How I Converted</a></li>
-    <li><a href="/2018/01/jagriti-yatra.html">Jagriti Yatra 2017</a></li>
-    <li><a href="/2017/08/private-cloud-part-2.html">Private Cloud Part 2 | Encrypted Storage With NextCloud</a></li>
-    <li><a href="/2018/07/eli5-how-https-works.html">ELI5 - How HTTPS Works</a></li>
+    <li><a href="/2021/02/the-best-time-of-your-life-is-right-now.html">The Best Time Of Your Life Is Right Now</a></li>
+    <li><a href="/2019/01/mumbai-to-berlin.html">Mumbai To Berlin</a></li>
+    <li><a href="/2018/03/hum-devs-kab-banenge.html">Hum Developers Kab Banenge?</a></li>
+    <li><a href="/2016/11/a-visit-to-the-taj-mahal.html">A Visit To The Taj Mahal</a></li>
+    <li><a href="/2019/05/be-easy-on-yourself.html">Be Easy On Yourself</a></li>
   </ul>
 </aside>
