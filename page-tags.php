@@ -25,7 +25,7 @@ get_header();
         ?>
           <li>
             <a href="#<?php echo $tag->name; ?>">
-              <?php echo $tag->name; ?> <span><?php echo $tag->count; ?></span>
+              <?php echo $tag->name; ?> <span>(<?php echo $tag->count; ?>)</span>
             </a>
           </li>
         <?php

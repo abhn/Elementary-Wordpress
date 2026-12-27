@@ -17,10 +17,10 @@
     "url": "https://github.com/Automattic/_s/issues"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^12.1.0",
     "dir-archiver": "^1.1.1",
-    "node-sass": "^4.14.1",
-    "rtlcss": "^2.5.0"
+    "esbuild": "^0.28.2",
+    "rtlcss": "^2.5.0",
+    "sass": "^1.109.0"
   },
   "rtlcssConfig": {
     "options": {
@@ -36,13 +36,11 @@
     "map": false
   },
   "scripts": {
-    "watch": "node-sass sass/style.scss -wo ./ && stylelint '*.css' --fix || true && stylelint '*.css' --fix & wp-scripts start",
-    "compile:css": "node-sass sass/style.scss -o ./ && stylelint '*.css' --fix || true && stylelint '*.css' --fix",
+    "build": "npm run compile:css && npm run compile:js",
+    "watch": "npm run compile:css -- --watch & npm run compile:js -- --watch",
+    "compile:css": "sass --no-source-map --silence-deprecation=import sass/style.scss:style.css",
     "compile:rtl": "rtlcss style.css style-rtl.css",
-    "lint:scss": "wp-scripts lint-style 'sass/**/*.scss'",
-    "lint:js": "wp-scripts lint-js 'js/*.js'",
-    "compile:js": "wp-scripts build",
-    "bundle": "dir-archiver --src . --dest ../_s.zip --exclude .DS_Store .stylelintrc.json .eslintrc .git .gitattributes .github .gitignore README.md composer.json composer.lock node_modules vendor package-lock.json package.json .travis.yml phpcs.xml.dist sass style.css.map",
-    "deploy": "./scripts/deploy.sh"
+    "compile:js": "esbuild src/index.js --bundle --minify --format=iife --target=es2018 --outfile=build/index.js",
+    "bundle": "dir-archiver --src . --dest ../_s.zip --exclude .DS_Store .stylelintrc.json .eslintrc .git .gitattributes .github .gitignore README.md composer.json composer.lock node_modules vendor package-lock.json package.json .travis.yml phpcs.xml.dist sass style.css.map"
   }
 }

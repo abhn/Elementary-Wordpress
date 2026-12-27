@@ -2,10 +2,9 @@
   <details class="nav-details-wrapper">
     <summary>
       <a class="nav-item" href='/'>Home</a> |
-      <a class="nav-item" title="Buckets of my writing" href='/tags'>Tags</a> |
       <a class="nav-item" title="About this blog and me" href='/about'>About</a> |
       <a class="nav-item" title="Handpicked word art" href='/quotes'>Quotes</a> |
-      <a class="nav-item" title="Tech setup notes" href='/setup'>Setup</a> |
+      <a class="nav-item" title="Buckets of my writing" href='/tags'>Tags</a> |
       <a class="nav-item" href='https://github.com/abhn'>Github</a> |
       <span class="nav-item" id="nav-details-toggle">More ✨</span>
     </summary>
